@@ -47,10 +47,10 @@ same. Libraries that build for both compilers are labelled **GWT + TeaVM** above
 
 ## Other work
 
-Read about the products built on this foundation:
+We also build:
 
-- **[Sarto](https://sarto.instanto.io)** — a distributed service framework.
-- **[Verrai](https://verrai.dev)** — HTML-first Java web applications.
+- **[Sarto](https://sarto.instanto.io)** — foundational libraries for TeaVM and a distributed service framework. Sarto depends only on TeaVM and brings standard Java approaches to the platform.
+- **[Verrai](https://verrai.dev)** — an extension of Errai, the GWT project, reimagined for TeaVM.
 
 ## Status and licence
 
