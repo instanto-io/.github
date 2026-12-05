@@ -1,12 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/instanto-io/.github/main/profile/assets/instanto-mark.svg" width="72" height="72" alt="Instanto" />
+  <img src="https://raw.githubusercontent.com/instanto-io/.github/main/profile/assets/instanto-mark.svg" width="72" height="72" alt="" />
 </p>
-
-# Instanto
 
 **Java browser libraries for GWT and TeaVM.**
 
-Instanto ports and maintains Java libraries that run in the browser. Each
+We port and maintain Java libraries that run in the browser. Each
 project keeps its upstream package names and API shape, then adapts the source
 for the compiler you use. Some build for both GWT and TeaVM from one source
 tree; others target TeaVM only.
@@ -64,4 +62,4 @@ says otherwise.
 
 ---
 
-Built on [GWT](https://www.gwtproject.org/) and [TeaVM](https://teavm.org/) · [Sponsor Instanto](https://github.com/sponsors/instanto-io)
+Built on [GWT](https://www.gwtproject.org/) and [TeaVM](https://teavm.org/) · [Sponsor us](https://github.com/sponsors/instanto-io)
