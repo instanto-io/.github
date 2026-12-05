@@ -25,9 +25,12 @@ tree; others target TeaVM only.
 - **[Domino Tea](https://github.com/instanto-io/domino-tea)** — Domino UI widgets for TeaVM. [Demo](https://instanto-io.github.io/domino-tea/teavm/)
 - **[Material Tea](https://github.com/instanto-io/material-tea)** — GWT Material Design widgets for TeaVM. [Demo](https://instanto-io.github.io/material-tea/)
 
-## Charts and testing
+## Charts
 
 - **[Charba for TeaVM](https://github.com/instanto-io/charba-tea)** — Charba 6.5 core and Chart.js for TeaVM.
+
+## Testing
+
 - **[Mockatcha](https://github.com/instanto-io/mockatcha)** — Mockito-style mocking and testing for TeaVM.
 - **[Webapp Testkit](https://github.com/instanto-io/webapp-testkit)** — browser testing from Java with TeaVM.
 
@@ -48,7 +51,7 @@ same. Libraries that build for both compilers are labelled **GWT + TeaVM** above
 
 Read about the products built on this foundation:
 
-- **[Sarto](https://sarto.instanto.io)** — portable Java libraries and a distributed framework.
+- **[Sarto](https://sarto.instanto.io)** — a distributed service framework.
 - **[Verrai](https://verrai.dev)** — HTML-first Java web applications.
 
 ## Status and licence
