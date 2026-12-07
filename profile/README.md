@@ -9,28 +9,30 @@ project keeps its upstream package names and API shape, then adapts the source
 for the compiler you use. Some build for both GWT and TeaVM from one source
 tree; others target TeaVM only.
 
+**Compiler labels:** **GWT 2.13.1** · **TeaVM** · **GWT 2.13.1 + TeaVM**
+
 ## Graphics and maps
 
-- **[three4tea](https://github.com/instanto-io/three4tea)** — three.js r187 bindings for TeaVM. [Demo](https://instanto-io.github.io/three4tea/)
-- **[Tealeaf](https://github.com/instanto-io/tealeaf)** — Leaflet 1.9.4 bindings for GWT and TeaVM. [Demo](https://instanto-io.github.io/tealeaf/)
+- **[three4tea](https://github.com/instanto-io/three4tea)** — three.js r187 bindings. **TeaVM** · [Demo](https://instanto-io.github.io/three4tea/)
+- **[Tealeaf](https://github.com/instanto-io/tealeaf)** — Leaflet 1.9.4 bindings. **GWT 2.13.1 + TeaVM** · [Demo](https://instanto-io.github.io/tealeaf/)
 
 ## Editors and UI
 
-- **[AceTea](https://github.com/instanto-io/acetea)** — Ace 1.45.2 editor for GWT and TeaVM. [Demo](https://instanto-io.github.io/acetea/)
-- **[CodeMirror Java](https://github.com/instanto-io/codemirror-java)** — CodeMirror 6 editor for GWT and TeaVM. [Demo](https://instanto-io.github.io/codemirror-java/)
-- **[Tea DnD](https://github.com/instanto-io/tea-dnd)** — GWT-DnD for modern GWT and TeaVM. [Demo](https://instanto-io.github.io/tea-dnd/)
-- **[Bootstrap Widgets](https://github.com/instanto-io/bootstrap-widgets)** — Bootstrap 3 and 5 widgets for GWT and TeaVM. [Demo](https://instanto-io.github.io/bootstrap-widgets/)
-- **[Domino Tea](https://github.com/instanto-io/domino-tea)** — Domino UI widgets for TeaVM. [Demo](https://instanto-io.github.io/domino-tea/teavm/)
-- **[Material Tea](https://github.com/instanto-io/material-tea)** — GWT Material Design widgets for TeaVM. [Demo](https://instanto-io.github.io/material-tea/)
+- **[AceTea](https://github.com/instanto-io/acetea)** — Ace 1.45.2 editor. **GWT 2.13.1 + TeaVM** · [Demo](https://instanto-io.github.io/acetea/)
+- **[CodeMirror Java](https://github.com/instanto-io/codemirror-java)** — CodeMirror 6 editor. **GWT 2.13.1 + TeaVM** · [Demo](https://instanto-io.github.io/codemirror-java/)
+- **[Tea DnD](https://github.com/instanto-io/tea-dnd)** — GWT-DnD for modern widgets. **GWT 2.13.1 + TeaVM** · [Demo](https://instanto-io.github.io/tea-dnd/)
+- **[Bootstrap Widgets](https://github.com/instanto-io/bootstrap-widgets)** — Bootstrap 3 and 5 widgets. **GWT 2.13.1 + TeaVM** · [Demo](https://instanto-io.github.io/bootstrap-widgets/)
+- **[Domino Tea](https://github.com/instanto-io/domino-tea)** — Domino UI widgets. **TeaVM** · [Demo](https://instanto-io.github.io/domino-tea/teavm/)
+- **[Material Tea](https://github.com/instanto-io/material-tea)** — GWT Material Design widgets. **TeaVM** · [Demo](https://instanto-io.github.io/material-tea/)
 
 ## Charts
 
-- **[Charba for TeaVM](https://github.com/instanto-io/charba-tea)** — Charba 6.5 core and Chart.js for TeaVM.
+- **[Charba for TeaVM](https://github.com/instanto-io/charba-tea)** — Charba 6.5 core and Chart.js. **TeaVM**
 
 ## Testing
 
-- **[Mockatcha](https://github.com/instanto-io/mockatcha)** — Mockito-style mocking and testing for TeaVM.
-- **[Webapp Testkit](https://github.com/instanto-io/webapp-testkit)** — browser testing from Java with TeaVM.
+- **[Mockatcha](https://github.com/instanto-io/mockatcha)** — Mockito-style mocking and testing. **TeaVM**
+- **[Webapp Testkit](https://github.com/instanto-io/webapp-testkit)** — browser testing from Java. **TeaVM**
 
 ## How the ports are built
 
@@ -49,8 +51,9 @@ same. Libraries that build for both compilers are labelled **GWT + TeaVM** above
 
 We also build:
 
-- **[Sarto](https://sarto.instanto.io)** — foundational libraries for TeaVM and a distributed service framework. Sarto depends only on TeaVM and brings standard Java approaches to the platform.
-- **[Verrai](https://verrai.dev)** — an extension of Errai, the GWT project, reimagined for TeaVM.
+- **[Sarto](https://sarto.instanto.io)** — foundational libraries for TeaVM and a distributed service framework. Sarto depends only on TeaVM and brings standard Java approaches to the platform. **TeaVM**
+- **Errai for GWT** — the Errai 4/5 programming model, updated for GWT 2.13.1 and WildFly 35. **GWT 2.13.1**
+- **[Verrai](https://verrai.dev)** — Errai's model reimagined for TeaVM. **TeaVM**
 
 ## Status and licence
 
