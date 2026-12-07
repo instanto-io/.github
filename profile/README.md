@@ -52,7 +52,7 @@ same. Libraries that build for both compilers are labelled with both compilers a
 We also build:
 
 - **[Sarto](https://sarto.instanto.io)** — foundational libraries for TeaVM and a distributed service framework. Sarto depends only on TeaVM and brings standard Java approaches to the platform. **TeaVM**
-- **Errai for GWT** — the Errai 4/5 programming model, updated for GWT 2.13.1 and WildFly 35. **GWT 2.13.1**
+- **[Errai for GWT](https://github.com/instanto-io/errai-jakarta)** — the Errai 4/5 migration path, updated for GWT 2.13.1, Jakarta and WildFly 35. **GWT 2.13.1**
 - **[Verrai](https://verrai.dev)** — Errai's model reimagined for TeaVM. **TeaVM**
 
 ## Status and licence
