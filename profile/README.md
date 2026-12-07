@@ -45,7 +45,7 @@ parents shared by the projects.
 
 GWT projects compile the canonical sources directly. TeaVM projects run the
 source adapter during their build, so package names and the Java API stay the
-same. Libraries that build for both compilers are labelled **GWT + TeaVM** above.
+same. Libraries that build for both compilers are labelled with both compilers above.
 
 ## Other work
 
